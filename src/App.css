@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.login-page {
+  background-color: #F8F6ED;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.logo-box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 280px;   
+  height: 110px; 
+  z-index: 10;
+  background-color: transparent;
+  border: none;
+}
+
+.logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background-color: transparent; 
+}
+
+/* Top right leaves */
+.leaves-top {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 35%;
+  z-index: 1;
+  background-color: transparent;
+  border: none;
+}
+
+/* Left leaves  */
+.leaves-left {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 35%;
+  bottom: 20px;
+  z-index: 10;
+}
+
+/* Main content */
+.login-box {
+  position: relative;
+  z-index: 2;
+  padding: 40px 0 100px 300px; 
+  max-width: 650px;
+} 
+
+h1 {
+  color: #4A5D23;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: #4A5D23;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.input-group {
+  margin-bottom: 24px;
+}
+
+.input-group label {
+  display: block;
+  color: #4A5D23;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.input-group input {
+  width: 100%;
+  max-width: 400px; 
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  font-size: 16px;
+  font-family: 'Poppins';
+  color: black;
+}
+
+.input-group input:focus {
+  outline: 2px solid #84A98C;
+}
+
+.forgot {
+  background: #E8F5E8;
+  color: #4A5D23;
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.signup-line {
+  margin-top: 16px;
+  font-size: 14px;
+  color: black;
+  display: flex;
+  align-items: center;
+}
+
+.signup-btn {
+  background: white;
+  border: 2px solid #2D2A26;
+  border-radius: 20px;
+  padding: 6px 14px;
+  margin-left: 10px;
+  font-family: 'Poppins';
+  cursor: pointer;
+  color: black;
+}
+
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 75px;
+  background: #6B7F3F;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 80px;
+  z-index: 5;
+}
+
+.main-login-btn {
+  background: #F1FAEE;
+  color: #4A5D23;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 50px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.main-login-btn:hover {
+  background: #e0ede0;
+}
+
+@media (max-width: 768px) {
+  .login-box { padding: 100px 20px 100px 20px; }
+  .leaves-left { display: none; }
+  .leaves-top { width: 50%; }
+  h1 { font-size: 32px; }
+  .bottom-bar { justify-content: center; padding: 0; }
+  .logo-box { width: 200px; height: 80px; }
+}

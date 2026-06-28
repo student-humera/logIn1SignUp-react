@@ -1,0 +1,90 @@
+/* Signup Page Specific Styles */
+.create-account-title {
+  background: white;
+  color: #6B7F3F;
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 25px;
+  margin-bottom: 40px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.signup-page-btn {
+  background: white;
+  border: 2px solid #2D2A26;
+  border-radius: 20px;
+  padding: 10px 30px;
+  font-size: 16px;
+  font-family: 'Poppins';
+  color: #6B7F3F;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.signup-page-btn:hover {
+  background: #F8F6ED;
+}
+
+.back-to-login {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #4A5D23;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.login-link-btn {
+  background: white;
+  border: 2px solid #2D2A26;  
+  border-radius: 20px;
+  padding: 6px 18px;
+  color: #4A5D23;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'Poppins';
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;  
+}
+
+.login-link-btn:hover {
+  background: #F8F6ED;
+  border-color: #6B7F3F;
+}
+
+/* Password validation error */
+.error-message {
+  color: #d32f2f;
+  font-size: 14px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.input-error {
+  outline: 2px solid #d32f2f !important;
+}
+.login-link-btn {
+  background: none;
+  border: none;
+  color: #4A5D23;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'Poppins';
+  padding: 0;
+  margin-left: 4px;
+}
+
+.login-link-btn:hover {
+  color: #6B7F3F;
+}
+
+.back-to-login {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #4A5D23;
+}
